@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rosé Room - Aesthetic Dining</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Styles for Aesthetics */
+        .font-primary { font-family: 'Playfair Display', serif; }
+        .font-secondary { font-family: 'Inter', sans-serif; }
+        .bg-gradient-rosy {
+            background: linear-gradient(180deg, #fce7f3 0%, #fbcfe8 100%); /* Light Pink to Slightly Deeper Pink */
+        }
+        .text-rose-gold { color: #b91c5a; } /* Deep Pink Accent */
+        
+        /* Smooth Scroll for Navigation */
+        html { scroll-behavior: smooth; }
+
+        /* Custom Scrollbar for better aesthetic experience */
+        body::-webkit-scrollbar { width: 8px; }
+        body::-webkit-scrollbar-track { background: #fce7f3; }
+        body::-webkit-scrollbar-thumb { 
+            background-color: #f472b6; 
+            border-radius: 20px;
+            border: 2px solid #fce7f3;
+        }
+    </style>
+</head>
+<body class="bg-pink-50 font-secondary text-gray-800">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-sm shadow-md rounded-b-xl mx-auto max-w-7xl">
+        <div class="px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Brand -->
+                <a href="#" class="flex-shrink-0 text-2xl font-primary font-bold text-rose-gold tracking-wider">
+                    The Rosé Room
+                </a>
+                
+                <!-- Desktop Navigation Links -->
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                    <a href="#about" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-pink-600 hover:text-pink-800 transition duration-150">Our Story</a>
+                    <a href="#menu" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-pink-600 hover:text-pink-800 transition duration-150">Menu</a>
+                    <a href="#contact" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-pink-600 hover:text-pink-800 transition duration-150">Contact</a>
+                </div>
+                
+                <!-- Reservation Button -->
+                <a href="#" class="hidden sm:block">
+                    <button class="px-4 py-2 border border-transparent text-sm font-medium rounded-full text-white bg-pink-500 hover:bg-pink-600 shadow-lg transition duration-300 transform hover:scale-105">
+                        Book a Table
+                    </button>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+
+        <!-- Hero Section (Full Width, Aesthetic Background) -->
+        <section class="bg-gradient-rosy rounded-3xl p-8 sm:p-16 mb-16 shadow-2xl overflow-hidden">
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 text-center md:text-left mb-8 md:mb-0">
+                    <h1 class="font-primary text-5xl sm:text-7xl font-bold leading-tight text-rose-gold">
+                        Effortless <br> Elegance.
+                    </h1>
+                    <p class="mt-4 text-xl text-pink-800 font-secondary">
+                        Experience fine dining curated with aesthetic pleasure and delicate flavor profiles.
+                    </p>
+                    <a href="#menu" class="mt-8 inline-block">
+                        <button class="px-8 py-3 text-lg font-semibold rounded-full text-white bg-pink-700 hover:bg-pink-800 shadow-xl transition duration-300 transform hover:translate-y-0.5">
+                            Explore the Menu
+                        </button>
+                    </a>
+                </div>
+                <!-- Placeholder Image (Aesthetic Food/Interior) -->
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="https://placehold.co/400x550/f9a8d4/831843?text=Aesthetic+Dining" 
+                         alt="Aesthetic presentation of Rosé Room dish" 
+                         class="w-full max-w-xs sm:max-w-sm rounded-xl shadow-2xl transform hover:scale-[1.02] transition duration-500"
+                         onerror="this.style.display='none'">
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story / About Section -->
+        <section id="about" class="py-12 mb-16">
+            <h2 class="font-primary text-4xl font-bold text-center text-rose-gold mb-10">Our Story of Rosé</h2>
+            
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div class="bg-white p-6 rounded-2xl shadow-xl border-t-4 border-pink-400">
+                    <p class="text-gray-600 leading-relaxed font-secondary text-lg">
+                        The Rosé Room was founded on the philosophy that dining should be a sensory journey. We fuse delicate French techniques with fresh, local ingredients, presented with an artistic flair. Every corner of our space, from the velvet seating to the soft lighting, is designed to complement the experience of our carefully crafted menu. We believe in beauty, flavor, and the gentle art of conversation over a perfect meal.
+                    </p>
+                    <p class="mt-4 text-sm text-pink-700 font-semibold italic">
+                        — Where every dish is a shade of perfection.
+                    </p>
+                </div>
+                 <!-- Placeholder Image (Interior Shot) -->
+                <img src="https://placehold.co/600x400/fecdd3/831843?text=Elegant+Interior" 
+                     alt="Elegant restaurant interior" 
+                     class="w-full rounded-2xl shadow-xl object-cover h-64 md:h-full transform hover:shadow-2xl transition duration-300"
+                     onerror="this.style.display='none'">
+            </div>
+        </section>
+
+        <!-- Menu Highlight Section -->
+        <section id="menu" class="py-12 bg-pink-100 rounded-3xl p-8 sm:p-12 mb-16">
+            <h2 class="font-primary text-4xl font-bold text-center text-pink-900 mb-12">Signature Menu Highlights</h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Menu Item 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition duration-300">
+                    <h3 class="font-primary text-2xl font-semibold text-pink-700 mb-2">The Lavender Panna Cotta</h3>
+                    <p class="text-sm text-gray-500">Delicate, floral, and perfectly set.</p>
+                    <img src="https://placehold.co/400x250/f9a8d4/831843?text=Panna+Cotta" 
+                         alt="Lavender Panna Cotta dessert" 
+                         class="w-full h-40 object-cover rounded-xl my-4"
+                         onerror="this.style.display='none'">
+                    <p class="text-gray-600 text-sm">A creamy Italian dessert infused with subtle lavender, served with wild berry compote.</p>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition duration-300">
+                    <h3 class="font-primary text-2xl font-semibold text-pink-700 mb-2">Rosé Seared Scallops</h3>
+                    <p class="text-sm text-gray-500">Our signature dish, rich and elegant.</p>
+                    <img src="https://placehold.co/400x250/fbcfe8/831843?text=Scallops" 
+                         alt="Seared Scallops dish" 
+                         class="w-full h-40 object-cover rounded-xl my-4"
+                         onerror="this.style.display='none'">
+                    <p class="text-gray-600 text-sm">Perfectly seared scallops on a bed of saffron risotto, drizzled with a light citrus reduction.</p>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition duration-300">
+                    <h3 class="font-primary text-2xl font-semibold text-pink-700 mb-2">Pink Peppercorn Filet</h3>
+                    <p class="text-sm text-gray-500">A classic with a subtle spicy twist.</p>
+                    <img src="https://placehold.co/400x250/f9a8d4/831843?text=Filet" 
+                         alt="Pink Peppercorn Filet" 
+                         class="w-full h-40 object-cover rounded-xl my-4"
+                         onerror="this.style.display='none'">
+                    <p class="text-gray-600 text-sm">Tender beef filet mignon crusted with pink peppercorns, served with seasonal root vegetables.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservation/Contact Section -->
+        <section id="contact" class="py-12 mb-16">
+            <h2 class="font-primary text-4xl font-bold text-center text-rose-gold mb-10">Visit Us or Book a Table</h2>
+
+            <div class="max-w-3xl mx-auto bg-pink-100 p-8 rounded-2xl shadow-2xl grid md:grid-cols-2 gap-8">
+                <!-- Location Info -->
+                <div class="space-y-4">
+                    <h3 class="font-primary text-2xl font-semibold text-pink-700">Location & Hours</h3>
+                    <p class="text-pink-900 font-medium">123 Aesthetic Avenue, City Center, Islamabad</p>
+                    <p class="text-sm text-gray-600">
+                        **Dinner:** Tue - Sun, 6:00 PM - 10:00 PM <br>
+                        **Brunch:** Sat - Sun, 11:00 AM - 3:00 PM <br>
+                        **Closed:** Monday
+                    </p>
+                    <p class="text-sm text-gray-700">Phone: (051) Rosé-Room</p>
+                </div>
+
+                <!-- Reservation Form (Simplified) -->
+                <div class="space-y-4">
+                    <h3 class="font-primary text-2xl font-semibold text-pink-700">Make a Reservation</h3>
+                    <form class="space-y-3">
+                        <input type="date" class="w-full p-3 border-2 border-pink-300 rounded-lg focus:ring-pink-500 focus:border-pink-500 transition duration-150">
+                        <input type="time" class="w-full p-3 border-2 border-pink-300 rounded-lg focus:ring-pink-500 focus:border-pink-500 transition duration-150">
+                        <input type="number" placeholder="Number of Guests" min="1" max="10" class="w-full p-3 border-2 border-pink-300 rounded-lg focus:ring-pink-500 focus:border-pink-500 transition duration-150">
+                        <button type="submit" class="w-full px-4 py-3 text-lg font-semibold rounded-lg text-white bg-pink-500 hover:bg-pink-600 transition duration-300 shadow-md">
+                            Confirm Booking
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-pink-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="font-primary text-2xl font-light mb-2">The Rosé Room</p>
+            <p class="text-sm text-pink-300">&copy; 2025. All Rights Reserved. Designed with Elegance.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
